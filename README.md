@@ -1,0 +1,67 @@
+# AI Engineering Yolculuğu
+
+Bu depo, Python bilmeden başlayıp üretimde çalışan AI sistemleri geliştirebilecek seviyeye
+ulaşmak için hazırlanmış uygulamalı bir eğitim alanıdır. Notebook'lar Türkçedir ve her konu
+**kavram → örnek → tahmin → alıştırma → mini proje** sırasıyla işlenir.
+
+## Hızlı başlangıç (Windows / PowerShell)
+
+VS Code içinde bu klasörü açın. Bu bilgisayarda kurulu olan `uv` ile terminalde:
+
+```powershell
+$env:UV_CACHE_DIR = "$PWD\.uv-cache"
+uv venv --python 3.12 .venv
+uv pip install --python .\.venv\Scripts\python.exe -r requirements.txt
+.\.venv\Scripts\python.exe -m ipykernel install --user --name ai-roadmap --display-name "Python (AI Roadmap)"
+```
+
+VS Code sağ alttan interpreter olarak `.venv` seçin. Notebook açınca sağ üstteki kernel
+menüsünden **Python (AI Roadmap)** seçin.
+
+PowerShell aktivasyona izin vermezse yalnızca açık terminal oturumu için:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\.venv\Scripts\Activate.ps1
+```
+
+## Çalışma sırası
+
+1. [Detaylı yol haritasını](ROADMAP.md) okuyun.
+2. `notebooks/01_python/00_notebook_ve_ilk_kod.ipynb` ile başlayın.
+3. Notebook'u sırayla çalıştırın; önce sonuçları tahmin edin.
+4. `exercises/python/` altındaki görevleri kendiniz tamamlayın.
+5. Takılırsanız kod, beklenti ve hata mesajıyla birlikte yardım isteyin.
+6. Kontrolleri çalıştırın:
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest
+.\.venv\Scripts\python.exe -m ruff check .
+.\.venv\Scripts\python.exe -m mypy
+```
+
+## Proje düzeni
+
+```text
+notebooks/          Dersler; numaralı sırayla ilerleyin
+exercises/          Çözmeniz gereken görevler
+solutions/          Örnek çözümler
+src/ai_roadmap/     Tekrar kullanılabilir uygulama kodu
+tests/              Otomatik testler
+data/raw/           Değiştirilmemiş ham veri
+data/processed/     İşlenmiş veri
+projects/           Portföy projeleri
+notes/              Öğrenme günlüğü ve aktif tekrar notları
+scripts/            Yardımcı üretim/doğrulama araçları
+```
+
+Şu anda yalnızca `notebooks/01_python/` ayrıntılıdır. Sonraki aşamalar ana yol haritasında
+görünür; ilgili aşamaya geçildiğinde notebook ve bağımlılıkları ayrıca hazırlanacaktır.
+
+## Öğrenme kuralı
+
+- Zamanın %60'ı kod yazmaya, %25'i kavramları anlamaya, %15'i tekrar ve teste ayrılır.
+- Kopyalamadan önce kodun çıktısı tahmin edilir.
+- Her hata mesajı tamamen okunur ve hata küçük bir örnekte yeniden üretilir.
+- Bir ders, alıştırmalar yardım almadan yapılmadan tamamlanmış sayılmaz.
+- İlk geçişte yalnızca zorunlu hücreler tamamlanır; derinlik konuları kendi sırası gelince açılır.

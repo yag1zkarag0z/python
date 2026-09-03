@@ -1,0 +1,6 @@
+# Aşama 1 — Python ve yazılım temelleri
+jupyterlab>=4.4,<5
+ipykernel>=6.30,<7
+pytest>=8.4,<9
+ruff>=0.12,<1
+mypy>=1.17,<2
