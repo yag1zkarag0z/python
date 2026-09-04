@@ -27,7 +27,10 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
 ## Çalışma sırası
 
-1. [Detaylı yol haritasını](ROADMAP.md) okuyun.
+1. Hedefinize uygun planı seçin:
+   - Genel aşamalar için [ana yol haritası](ROADMAP.md)
+   - Python temeli olanlar için [hızlandırılmış plan](ROADMAP_DETAYLI.md)
+   - Mezuniyete kadar gelişim için [iki yıllık plan](ROADMAP_2_YIL.md)
 2. `notebooks/01_python/00_notebook_ve_ilk_kod.ipynb` ile başlayın.
 3. Notebook'u sırayla çalıştırın; önce sonuçları tahmin edin.
 4. `exercises/python/` altındaki görevleri kendiniz tamamlayın.
