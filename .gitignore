@@ -1,4 +1,11 @@
 .venv/
+.venv-learning-check/
+.venv-delivery-check/
+notes/arsiv/*.zip
+# Tek seferlik yerel müfredat üretim araçları; güncel dersler doğrudan düzenlenir.
+scripts/advanced_content.py
+scripts/practice_catalog.py
+scripts/upgrade_python_curriculum.py
 .uv-cache/
 __pycache__/
 *.py[cod]

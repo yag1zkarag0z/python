@@ -11,10 +11,12 @@ tool_cost = 150.0
 
 # TODO: total_cost, remaining_budget ve used_percent değerlerini hesapla ve yazdır.
 
-total_cost = book_cost + tool_cost + course_cost;
+total_cost = book_cost + tool_cost + course_cost
 remaining_budget = monthly_budget - total_cost
-used_percent = (remaining_budget / monthly_budget) * 100;
+# Düzeltme: kullanılan oran, harcanan tutarın bütçeye oranıdır (%45).
+# Önceki çözüm notes/arsiv içindeki değişim öncesi kopyada korunuyor.
+used_percent = (total_cost / monthly_budget) * 100
 
-print(total_cost);
-print(remaining_budget);
-print(used_percent);
+print(total_cost)
+print(remaining_budget)
+print(used_percent)

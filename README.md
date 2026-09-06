@@ -27,6 +27,13 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
 ## Çalışma sırası
 
+Güncel düzen: 00–20 dersleri ve çalışma kâğıtları korunur. Bağımsız görevler ilgili çalışma
+kâğıdının sonundaki kod hücresindedir; ayrı `practice` klasörü kullanılmaz. Cevabını kaydettikten
+sonra proje kökünde `python scripts/check_lesson.py --lesson 6` gibi yalnız kendi dersini kontrol
+et. [İlerleme tablosu](notes/python_ilerleme.md) ile yardımlı, bağımsız ve bir hafta sonraki
+tekrarını ayrı kaydet. `labs/python/` altındaki debugger, CLI ve test uygulamaları ilgili
+derslerde bağlantılıdır.
+
 1. Hedefinize uygun planı seçin:
    - Genel aşamalar için [ana yol haritası](ROADMAP.md)
    - Python temeli olanlar için [hızlandırılmış plan](ROADMAP_DETAYLI.md)

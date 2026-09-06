@@ -9,14 +9,17 @@ score = int(score_text)
 
 # TODO: Önce geçerlilik, sonra başarı aralığı kontrollerini yaz.
 
-if 0<score and score<=49:
-    result = "Başarısız";
-elif 50<= score and score<69:
-     result = "Geçer";
-elif 70<score and score <= 84:
-     result = "İyi";
-elif 85<= score and score <= 100:
-     result = "Başarılı";  
+# Düzeltme: önce geçerlilik, sonra dahil olan alt sınırlar.
+# Önceki deneme notes/arsiv kopyasında; bağımsız tekrar 06 çalışma kâğıdı içinde.
+if score < 0 or score > 100:
+    result = "Geçersiz"
+elif score >= 85:
+    result = "Çok iyi"
+elif score >= 70:
+    result = "İyi"
+elif score >= 50:
+    result = "Geçer"
+else:
+    result = "Başarısız"
 
-print(result);
-
+print(result)
