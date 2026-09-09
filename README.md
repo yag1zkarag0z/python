@@ -65,8 +65,10 @@ notes/              Öğrenme günlüğü ve aktif tekrar notları
 scripts/            Yardımcı üretim/doğrulama araçları
 ```
 
-Şu anda yalnızca `notebooks/01_python/` ayrıntılıdır. Sonraki aşamalar ana yol haritasında
-görünür; ilgili aşamaya geçildiğinde notebook ve bağımlılıkları ayrıca hazırlanacaktır.
+Python sonrasında [NumPy — adım adım](notebooks/02_numpy/00_numpy_adim_adim.ipynb)
+notebook'una geçin. Beş oturuma ayrılan anlatım; küçük örnekler, altı alıştırma ve öğrenci
+not raporu projesi içerir. Kurulum ve çalışma sırası için [NumPy rehberine](notebooks/02_numpy/README.md)
+bakın. Sonraki aşamalar ana yol haritasında görünür.
 
 ## Öğrenme kuralı
 
