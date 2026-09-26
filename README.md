@@ -68,7 +68,10 @@ scripts/            Yardımcı üretim/doğrulama araçları
 Python sonrasında [NumPy — adım adım](notebooks/02_numpy/00_numpy_adim_adim.ipynb)
 notebook'una geçin. Beş oturuma ayrılan anlatım; küçük örnekler, altı alıştırma ve öğrenci
 not raporu projesi içerir. Kurulum ve çalışma sırası için [NumPy rehberine](notebooks/02_numpy/README.md)
-bakın. Sonraki aşamalar ana yol haritasında görünür.
+bakın. Ardından [Pandas — adım adım](notebooks/03_pandas/00_pandas_adim_adim.ipynb)
+notebook'una geçin. Seçim, filtreleme, temizleme ve birleştirme konuları; alıştırmalar
+ve CSV üzerinden sipariş özeti projesiyle çalışılır. [Pandas rehberi](notebooks/03_pandas/README.md)
+kurulum ve çalışma sırasını açıklar. Sonraki aşamalar ana yol haritasında görünür.
 
 ## Öğrenme kuralı
 

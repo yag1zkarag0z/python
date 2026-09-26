@@ -1,0 +1,12 @@
+order_id,city,product,quantity,unit_price,date
+1,Ankara, Kitap ,2,50,2026-09-01
+2,Istanbul,Kalem,3,10,2026-09-01
+3,Ankara,Defter,1,40,2026-09-02
+4,,Kitap,1,50,2026-09-02
+5,Izmir,Kalem,iki,10,2026-09-03
+6,Istanbul,Defter,2,40,2026-09-03
+7,Izmir,Kitap,-1,50,2026-09-04
+8,Ankara,Kalem,4,,2026-09-04
+9,Izmir,Defter,2,40,2026-09-05
+10,Istanbul,Kitap,1,50,2026-09-05
+2,Istanbul,Kalem,3,10,2026-09-01
