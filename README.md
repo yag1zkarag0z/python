@@ -1,8 +1,8 @@
-# AI Engineering Yolculuğu
+# Python Çalışma Notları
 
-Bu depo, Python bilmeden başlayıp üretimde çalışan AI sistemleri geliştirebilecek seviyeye
-ulaşmak için hazırlanmış uygulamalı bir eğitim alanıdır. Notebook'lar Türkçedir ve her konu
-**kavram → örnek → tahmin → alıştırma → mini proje** sırasıyla işlenir.
+Yapay zekâ ve makine öğrenmesi çalışmaları için Python temellerini tekrar ettiğim Türkçe notebook'lar, alıştırmalar ve küçük uygulamalar. Derslerde kavram anlatımı, örnekler ve uygulama görevleri var.
+
+Devam çalışmaları için [NumPy](https://github.com/yag1zkarag0z/NUMPY) ve [pandas](https://github.com/yag1zkarag0z/PANDAS) notebook'larına bakabilirsin.
 
 ## Hızlı başlangıç (Windows / PowerShell)
 
@@ -60,7 +60,7 @@ src/ai_roadmap/     Tekrar kullanılabilir uygulama kodu
 tests/              Otomatik testler
 data/raw/           Değiştirilmemiş ham veri
 data/processed/     İşlenmiş veri
-projects/           Portföy projeleri
+projects/           Projeler için ayrılmış klasör
 notes/              Öğrenme günlüğü ve aktif tekrar notları
 scripts/            Yardımcı üretim/doğrulama araçları
 ```
